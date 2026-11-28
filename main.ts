@@ -312,7 +312,7 @@ const rowY = leadY + 646;
 // Left: Kuwait — set as a red-flagged dispatch box.
 fillRect(60, rowY, 880, 296, [253, 248, 238]);
 fillRect(60, rowY, 880, 10, RED);
-drawText("MIDDLE EAST · DISPATCH", 84, rowY + 28, 21, RED, 1.5, 3);
+drawText("MIDDLE EAST · DISPATCH FROM KUWAIT", 84, rowY + 28, 21, RED, 1.5, 3);
 drawText("DRONE ATTACK IN KUWAIT", 84, rowY + 62, 40, INK, 1.55, 1);
 drawText("KILLS TWO ITALIAN TECHNICIANS", 84, rowY + 112, 40, INK, 1.55, 1);
 drawWrapped(
@@ -333,6 +333,7 @@ hRule(60, rowY + 324, W - 120, 3, INK);
 // ------------------------------------------------------------ the grid
 const gridY = rowY + 352;
 drawText("THE DAY IN SIX MORE STORIES", 60, gridY, 26, NAVY, 1.5, 4);
+drawText("· EDITED IN ONE PROGRAM ·", 60 + textWidth("THE DAY IN SIX MORE STORIES", 26, 4) + 30, gridY + 4, 18, SLATE, 1.1, 2);
 hRule(60, gridY + 42, W - 120, 2, SLATE);
 const tiles = [
   { tag: "AFRICA · HEALTH", color: TEAL, head: "CONGO EBOLA PASSES 12,000 CASES",
