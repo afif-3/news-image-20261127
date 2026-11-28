@@ -263,7 +263,7 @@ hRule(60, 292, W - 120, 5, INK);
 // ------------------------------------------------------------ the lead
 // Left: the big story. Right: a composed visual panel.
 const leadY = 318;
-drawText("EUROPE · LEAD STORY", 60, leadY, 24, RED, 1.5, 4);
+drawText("EUROPE · THE LEAD STORY", 60, leadY, 24, RED, 1.5, 4);
 const leadHead = ["EU SUMMIT ENDS", "WITH NO DEAL ON", "€45BN FOR UKRAINE"];
 leadHead.forEach((ln, i) => drawText(ln, 58, leadY + 36 + i * 80, 62, INK, 1.45, 1));
 const leadBody =
@@ -271,7 +271,7 @@ const leadBody =
 drawWrapped(leadBody, 60, leadY + 282, 24, [44, 44, 50], 0.95, 0.6, 880, 11);
 // Lead stat strip
 const statY = leadY + 282 + 168;
-const stats = [["€45BN", "LOAN AT STAKE"], ["24 / 27", "STATES IN FAVOUR"], ["17-18 DEC", "DECISION RETURNS"]];
+const stats = [["€45BN", "LOAN AT STAKE"], ["24 / 27", "STATES IN FAVOUR"], ["17-18 DEC", "DECISION DUE THEN"]];
 stats.forEach((s, i) => {
   const sx = 60 + i * 300;
   fillRect(sx, statY, 276, 96, i === 1 ? NAVY : PALE);
